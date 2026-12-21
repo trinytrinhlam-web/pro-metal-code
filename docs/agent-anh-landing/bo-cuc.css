@@ -1,0 +1,88 @@
+/* =====================================================================
+ * Pro-Metal — Bố cục ảnh cho landing page (thêm 12/2026)
+ * Dán MỘT LẦN vào: WP Admin > Giao diện > Tùy biến > CSS bổ sung.
+ * Chỉ tác động lên các class mới dưới đây, không đổi giao diện cũ.
+ * Dùng biến màu của theme (--pm-*), có giá trị dự phòng.
+ * ===================================================================== */
+
+/* 1. ẢNH ĐẦU TRANG — khối Cột (Columns) class: pm-hero-photo
+      Cột trái: đoạn giới thiệu + nút; cột phải: 1 ảnh thực tế 16:9 */
+.wp-block-columns.pm-hero-photo{gap:32px;align-items:center;margin:8px 0 44px}
+.pm-hero-photo .wp-block-image{margin:0}
+.pm-hero-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;
+	border-radius:var(--pm-r-lg,14px);box-shadow:var(--pm-sh-card,0 10px 26px rgba(11,58,78,.08))}
+.pm-hero-photo p:first-child{margin-top:0}
+.pm-hero-photo .pm-btn,.pm-contact-banner .pm-btn{margin:6px 10px 6px 0}
+/* Nút trong nội dung bài: bỏ gạch chân/màu link của .pm-prose */
+.pm-prose a.pm-btn,.pm-prose a.pm-btn:hover{text-decoration:none}
+.pm-prose a.pm-btn--zalo,.pm-prose a.pm-btn--zalo:hover{color:#fff}
+.pm-prose a.pm-btn--call,.pm-prose a.pm-btn--call:hover{color:var(--pm-text,#1e2b33)}
+
+/* 2. ẢNH CẠNH CHỮ — khối Cột class: pm-split (đảo bên: thêm pm-split--dao) */
+.wp-block-columns.pm-split{gap:32px;align-items:flex-start;margin:12px 0 32px}
+.pm-split .wp-block-image{margin:0}
+.pm-split img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--pm-r-md,12px)}
+.pm-split ul,.pm-split ol{margin-top:0}
+@media (min-width:782px){.wp-block-columns.pm-split--dao{flex-direction:row-reverse}}
+
+/* 3. LƯỚI ẢNH — khối Thư viện (Gallery) class: pm-photo-grid, 3 cột, bật "Cắt ảnh" */
+.wp-block-gallery.pm-photo-grid{gap:12px!important;margin:12px 0 32px}
+.wp-block-gallery.pm-photo-grid img{aspect-ratio:4/3;object-fit:cover;border-radius:var(--pm-r-sm,8px)}
+
+/* Ảnh đơn trong mục: luôn rộng hết cột, không bó 760px lệch trái */
+.pm-prose figure.wp-block-image.pm-anh-rong,
+.pm-prose figure.wp-block-image.pm-anh-rong img{width:100%!important;max-width:100%;height:auto}
+.pm-prose figure.wp-block-image.pm-anh-rong img{aspect-ratio:16/9;object-fit:cover;border-radius:var(--pm-r-md,12px)}
+
+/* Chú thích "Ảnh minh họa" nhỏ, xám */
+.pm-prose .wp-element-caption{font-size:13px;color:var(--pm-muted,#5a6b76);text-align:left;margin-top:6px}
+
+/* 4. FAQ CÓ ẢNH — khối Cột class: pm-faq-photo
+      Cột trái (35%): ảnh 4:3 dính khi cuộn; cột phải (65%): các khối Chi tiết (Details) */
+.wp-block-columns.pm-faq-photo{gap:32px;align-items:flex-start;margin:12px 0 36px}
+.pm-faq-photo .wp-block-image{margin:0}
+.pm-faq-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--pm-r-md,12px)}
+@media (min-width:782px){.pm-faq-photo>.wp-block-column:first-child{position:sticky;top:110px}}
+.pm-faq-photo .wp-block-details{border:1px solid var(--pm-line,#d6e3ea);border-radius:var(--pm-r-md,12px);
+	background:#fff;margin:0 0 12px;padding:0;overflow:hidden}
+.pm-faq-photo .wp-block-details[open]{border-color:var(--pm-brand,#224b69);box-shadow:var(--pm-sh-card,0 10px 26px rgba(11,58,78,.08))}
+.pm-faq-photo .wp-block-details summary{display:flex;align-items:center;gap:12px;padding:16px 18px;cursor:pointer;
+	list-style:none;font-weight:600;color:var(--pm-brand-dark,#0b3a4e)}
+.pm-faq-photo .wp-block-details summary::-webkit-details-marker{display:none}
+.pm-faq-photo .wp-block-details summary::after{content:"";flex:none;width:.6em;height:.6em;margin-left:auto;
+	border-right:2px solid var(--pm-accent,#f0932b);border-bottom:2px solid var(--pm-accent,#f0932b);
+	transform:rotate(45deg);transition:transform .2s ease}
+.pm-faq-photo .wp-block-details[open] summary::after{transform:rotate(-135deg)}
+.pm-faq-photo .wp-block-details>:not(summary){margin:0 18px 16px;line-height:1.7}
+
+/* 5. BANNER LIÊN HỆ — khối Nhóm (Group) class: pm-contact-banner
+      bên trong là khối Cột: chữ + nút Gọi/Zalo | ảnh thực tế */
+.wp-block-group.pm-contact-banner{background:linear-gradient(135deg,var(--pm-brand-dark,#0b3a4e),var(--pm-brand,#224b69));
+	color:#fff;border-radius:var(--pm-r-lg,14px);padding:36px;margin:20px 0 40px;overflow:hidden}
+.pm-contact-banner .wp-block-columns{gap:32px;align-items:center!important;margin:0}
+.pm-contact-banner .wp-block-column,.pm-hero-photo>.wp-block-column{align-self:center}
+.pm-contact-banner h2,.pm-contact-banner h3,.pm-contact-banner p{color:#fff}
+.pm-contact-banner h2{margin-top:0}
+.pm-contact-banner .wp-block-image{margin:0}
+.pm-contact-banner img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--pm-r-md,12px)}
+@media (max-width:781px){
+	.wp-block-group.pm-contact-banner{padding:24px 18px}
+	.pm-contact-banner .wp-block-column:last-child{order:-1} /* ảnh lên trên khi xem điện thoại */
+	.pm-hero-photo>.wp-block-column:last-child{order:-1}   /* ảnh đầu trang lên trên ở mobile */
+	.pm-hero-photo .pm-btn,.pm-contact-banner .pm-btn{width:100%;justify-content:center;margin-right:0}
+}
+
+/* 6. Trang landing template (.pm-lp): ảnh chèn trong nội dung Rich text của khối */
+.pm-lp .pm-lp-intro img{max-width:100%;height:auto;border-radius:var(--pm-r-md,12px)}
+.pm-lp .pm-lp-intro .pm-split-html{display:grid;grid-template-columns:2fr 3fr;gap:28px;align-items:start;margin:8px 0 20px}
+.pm-lp .pm-lp-intro .pm-split-html figure{margin:0}
+.pm-lp .pm-lp-intro .pm-split-html img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:781px){.pm-lp .pm-lp-intro .pm-split-html{grid-template-columns:1fr}}
+/* Hàng 2–3 ảnh chèn trong Rich text (khối "intro" không tiêu đề, đặt ngay sau
+   khối thẻ/cam kết/khu vực/FAQ để mục đó có ảnh): <div class="pm-anh-luoi">…</div> */
+.pm-lp .pm-anh-luoi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0}
+.pm-lp .pm-anh-luoi--2{grid-template-columns:repeat(2,1fr)}
+.pm-lp .pm-anh-luoi figure{margin:0}
+.pm-lp .pm-anh-luoi img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--pm-r-md,12px)}
+.pm-lp .pm-anh-luoi figcaption{font-size:13px;color:var(--pm-muted,#5a6b76);margin-top:6px}
+@media (max-width:781px){.pm-lp .pm-anh-luoi{grid-template-columns:1fr 1fr}}

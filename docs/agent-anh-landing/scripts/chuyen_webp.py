@@ -4,10 +4,10 @@
 Cần: Python 3 và Pillow  ->  pip install pillow
 
 Cách dùng (Windows, PowerShell):
-    python chuyen_webp.py "F:\\Images Iron door\\IMG_1234.jpg" cong-sat-2-canh-nha-pho-binh-tan
+    python chuyen_webp.py "E:\\OneDrive\\Desktop\\Images Iron door\\IMG_1234.jpg" cong-sat-2-canh-nha-pho-binh-tan
     python chuyen_webp.py anh.jpg ten-file --ty-le 16:9      # cắt giữa về 16:9 (ảnh đầu trang)
     python chuyen_webp.py anh.jpg ten-file --ty-le 4:3       # cắt giữa về 4:3 (ảnh trong mục)
-    python chuyen_webp.py anh.jpg ten-file --rong 1600 --chat-luong 80 --ra "F:\\Images Iron door\\_webp"
+    python chuyen_webp.py anh.jpg ten-file --rong 1600 --chat-luong 80 --ra "E:\\OneDrive\\Desktop\\Images Iron door\\_webp"
 
 Mặc định: cạnh dài tối đa 1600px, chất lượng 80, lưu vào thư mục "_webp" cạnh ảnh gốc.
 Ảnh gốc KHÔNG bị sửa. Tên file: tự bỏ dấu, chữ thường, nối bằng gạch ngang.

@@ -1,7 +1,7 @@
 # Nhiệm vụ: thêm ảnh thực tế và làm đẹp bố cục landing page suachuacuasat.com
 
 Bạn là agent chạy **trên máy của người dùng** (máy Windows "An-Manu"), trong ứng dụng Claude Desktop, có trình duyệt tích hợp.
-Đọc hết file này trước khi làm gì. Đường dẫn bên dưới tính từ thư mục chứa file này (thường là `F:\Images Iron door\_agent\`).
+Đọc hết file này trước khi làm gì. Đường dẫn bên dưới tính từ thư mục chứa file này (thường là `E:\OneDrive\Desktop\Images Iron door\_agent\`).
 Đọc `05-tien-do.md` trước tiên để biết phiên trước đã làm tới đâu. Các file khác trong thư mục:
 
 | File | Dùng khi |
@@ -27,7 +27,7 @@ bố cục đẹp và cân đối hơn trang mẫu https://suachuacuasat.com/cua
    - WP Admin: https://suachuacuasat.com/wp-admin/
    - Google Flow: https://labs.google/fx/tools/flow
 2. **Mỗi H2 phải có ảnh.** Thứ tự ưu tiên nguồn ảnh:
-   1. Ảnh thực tế trong `F:\Images Iron door` (thư mục đang mở, kể cả thư mục con).
+   1. Ảnh thực tế trong `E:\OneDrive\Desktop\Images Iron door` (thư mục đang mở, kể cả thư mục con).
    2. Ảnh thực tế đã có trong Media Library của website (tìm theo từ khóa, xem kỹ ảnh có đúng nội dung mục không).
    3. Chỉ khi không có ảnh thật phù hợp mới tạo bằng Google Flow (xem `04-prompt-flow.md`).
    Ảnh thật phải **đúng nội dung mục**: mục mái tôn không dùng ảnh cửa nhôm. Không dùng một ảnh cho hai mục trong cùng trang.
@@ -73,10 +73,12 @@ bố cục đẹp và cân đối hơn trang mẫu https://suachuacuasat.com/cua
      Sửa trong khối HTML tùy chỉnh / trình soạn mã, giữ nguyên cấu trúc và `<style>` có sẵn.
 - **Repo GitHub chưa khớp với theme đang chạy trên website** (website có thêm các khối như formula, sol, panel, intro có tiêu đề…).
   Vì vậy: xem trường thật trong WP Admin, đừng suy ra từ code repo; không tải theme từ repo lên website.
+- Thư mục ảnh nằm trong **OneDrive**: ảnh có thể chỉ ở dạng "trực tuyến" (chưa tải về máy). Nếu đọc ảnh lỗi hoặc chậm, nhờ người dùng
+  bấm chuột phải thư mục > "Luôn giữ trên thiết bị này". Thư mục `_webp` và `_agent` cũng sẽ được OneDrive đồng bộ, không sao.
 - Ảnh lazy-load: khi tự kiểm tra trong trình duyệt phải cuộn hết trang. Script `ra_soat_anh.py` đọc HTML gốc nên không bị ảnh hưởng.
 - Cache: sau khi cập nhật, nếu trang chưa đổi thì mở lại kèm `?nocache=1` hoặc xóa cache plugin (nếu có, hỏi người dùng trước).
 
 ## Báo cáo cuối cùng
 
-Khi xong, báo lại: danh sách trang đã sửa (link), với mỗi trang: ảnh nào là ảnh thực tế (tên file, nguồn F:\ hay Media Library),
+Khi xong, báo lại: danh sách trang đã sửa (link), với mỗi trang: ảnh nào là ảnh thực tế (tên file, nguồn thư mục ảnh hay Media Library),
 ảnh nào tạo bằng Flow (tên file + prompt đã dùng), mục nào còn tồn đọng. Lấy từ `05-tien-do.md`.

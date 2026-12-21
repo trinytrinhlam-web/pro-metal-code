@@ -8,7 +8,7 @@ Agent cập nhật file này sau mỗi bước. Phiên sau đọc file này đ�
 - Trang thử: (chưa chọn) — trạng thái: chưa làm / chờ duyệt / đã duyệt
 - Ghi chú của người dùng khi duyệt:
 
-## Kho ảnh thật (F:\Images Iron door)
+## Kho ảnh thật (E:\OneDrive\Desktop\Images Iron door)
 
 | Thư mục / file | Nội dung | Nhóm | Đã dùng ở trang / mục |
 |---|---|---|---|
@@ -28,4 +28,4 @@ Agent cập nhật file này sau mỗi bước. Phiên sau đọc file này đ�
 
 | Mục H2 | Ảnh (file .webp, ID) | Nguồn | Alt | Prompt Flow (nếu có) |
 |---|---|---|---|---|
-| (đầu trang) |  | F:\ / Media Library / Flow |  |  |
+| (đầu trang) |  | Thư mục ảnh / Media Library / Flow |  |  |

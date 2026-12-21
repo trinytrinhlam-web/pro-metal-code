@@ -6,7 +6,7 @@
 2. Kiểm tra Giao diện > Tùy biến > **CSS bổ sung** đã có đoạn `bo-cuc.css` chưa (tìm dòng "Bố cục ảnh cho landing page").
    Chưa có thì dán nguyên file vào cuối, bấm Đăng. Chỉ làm bước này một lần, và nói cho người dùng biết.
 3. Cài Pillow nếu chưa có: `pip install pillow`. Kiểm tra: `python scripts\chuyen_webp.py -h`.
-4. Lập danh mục ảnh thật trong `F:\Images Iron door`: liệt kê thư mục con, xem nhanh từng ảnh (mở bằng công cụ đọc ảnh),
+4. Lập danh mục ảnh thật trong `E:\OneDrive\Desktop\Images Iron door`: liệt kê thư mục con, xem nhanh từng ảnh (mở bằng công cụ đọc ảnh),
    ghi vào `05-tien-do.md` phần "Kho ảnh thật" theo nhóm: cửa sắt, cổng sắt, cửa kéo, cửa cuốn, lan can, cầu thang, mái tôn,
    mái hiên, hàn sắt, inox, nhôm kính, thợ đang làm, xưởng. Ghi chú ảnh nào đã dùng ở trang nào để không lặp.
 
@@ -27,7 +27,7 @@ Với mỗi H2 (kể cả mục đã có ảnh nhưng bố cục xấu), ghi và
 
 | Mục H2 | Cần ảnh gì | Nguồn | File / prompt |
 |---|---|---|---|
-| (đầu trang) | ảnh lớn 16:9 đúng dịch vụ | F:\ … | cong-sat-… .webp |
+| (đầu trang) | ảnh lớn 16:9 đúng dịch vụ | Thư mục ảnh … | cong-sat-… .webp |
 | … | … | Media Library / Flow | … |
 
 Gợi ý nội dung ảnh theo kiểu mục:
@@ -50,8 +50,8 @@ Gợi ý nội dung ảnh theo kiểu mục:
 ## 3. Chuẩn bị file ảnh
 
 ```
-python scripts\chuyen_webp.py "F:\Images Iron door\...\IMG_1234.jpg" "cong sat 2 canh nha pho binh tan" --ty-le 16:9
-python scripts\chuyen_webp.py "F:\Images Iron door\...\IMG_2200.jpg" "tho do o cua sat" --ty-le 4:3
+python scripts\chuyen_webp.py "E:\OneDrive\Desktop\Images Iron door\...\IMG_1234.jpg" "cong sat 2 canh nha pho binh tan" --ty-le 16:9
+python scripts\chuyen_webp.py "E:\OneDrive\Desktop\Images Iron door\...\IMG_2200.jpg" "tho do o cua sat" --ty-le 4:3
 ```
 
 - `--ty-le 16:9` cho ảnh đầu trang, `--ty-le 4:3` cho ảnh trong mục. Ảnh lưu ở thư mục `_webp` cạnh ảnh gốc; ảnh gốc giữ nguyên.

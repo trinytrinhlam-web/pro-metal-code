@@ -1,13 +1,13 @@
 # Thư mục làm việc cho agent: ảnh landing page suachuacuasat.com
 
 Thư mục này chứa mọi thông tin một agent Claude cần để thêm ảnh thực tế và làm đẹp bố cục các landing page,
-làm việc **trên máy của bạn** (nơi có thư mục `F:\Images Iron door`, trình duyệt tích hợp, đăng nhập WP Admin và Google Flow).
+làm việc **trên máy của bạn** (nơi có thư mục `E:\OneDrive\Desktop\Images Iron door`, trình duyệt tích hợp, đăng nhập WP Admin và Google Flow).
 
 ## Cách dùng
 
-1. Tải thư mục này về máy, chép **toàn bộ nội dung** vào `F:\Images Iron door\_agent\`
-   (hoặc chép `CLAUDE.md` ra ngay `F:\Images Iron door\` để agent tự đọc khi mở phiên ở thư mục đó, các file còn lại để trong `_agent`).
-2. Trên máy, mở ứng dụng Claude Desktop > Claude Code, tạo phiên mới chạy **trên máy này** (không phải cloud) với thư mục `F:\Images Iron door`.
+1. Tải thư mục này về máy, chép **toàn bộ nội dung** vào `E:\OneDrive\Desktop\Images Iron door\_agent\`
+   (hoặc chép `CLAUDE.md` ra ngay `E:\OneDrive\Desktop\Images Iron door\` để agent tự đọc khi mở phiên ở thư mục đó, các file còn lại để trong `_agent`).
+2. Trên máy, mở ứng dụng Claude Desktop > Claude Code, tạo phiên mới chạy **trên máy này** (không phải cloud) với thư mục `E:\OneDrive\Desktop\Images Iron door`.
 3. Câu mở đầu gợi ý:
 
    > Đọc `_agent\CLAUDE.md` và làm theo. Bắt đầu với trang thử thiet-ke-thi-cong-sua-chua-cua-sat-hcm. Mở trang đăng nhập WP Admin để tôi tự đăng nhập.

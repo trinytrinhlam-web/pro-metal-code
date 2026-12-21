@@ -1,6 +1,6 @@
 # Prompt Google Flow
 
-Chỉ tạo ảnh bằng Flow cho mục **không có ảnh thực tế phù hợp** (đã tìm trong `F:\Images Iron door` và Media Library).
+Chỉ tạo ảnh bằng Flow cho mục **không có ảnh thực tế phù hợp** (đã tìm trong `E:\OneDrive\Desktop\Images Iron door` và Media Library).
 Mở https://labs.google/fx/tools/flow, **để người dùng tự đăng nhập** tài khoản Google. Chọn chế độ tạo **ảnh** (không phải video).
 
 ## Cách dùng
